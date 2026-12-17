@@ -1,0 +1,11 @@
+# dDisenchant changelog
+
+## 1.0.0
+
+First version, for **WoW: Forever** (Interface 16001).
+
+- Hold Alt over an item in your bags or bank and click: it is disenchanted. The item under the mouse glows, and its tooltip names the spell.
+- The same click picks locks (Pick Lock, skeleton keys, Scroll of Khadgar's Unlocking; also in the trade window), reads scrolls with Comprehension and feeds the hunter's pet.
+- The game's question about an epic item is answered by itself.
+- An item the game refuses to touch in the bank moves into the bags, and the second click on the same spot disenchants it.
+- Gear of your equipment sets and items protected in EllesmereUI are left alone.

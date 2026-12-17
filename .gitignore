@@ -1,0 +1,5 @@
+*.DS_Store
+# Made by the release workflow and by local runs of the packager.
+RELEASE-NOTES.md
+github-notes.md
+.release/

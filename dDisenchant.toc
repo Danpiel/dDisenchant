@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: |cFFFFFFFFd|r|cFFFF5CDDDisenchant|r
+## Notes: Alt-click an item in your bags or bank to disenchant it, or to open, read or feed it to your pet. The item under the mouse glows, and the question about epics answers itself.
+## Notes-ruRU: Alt+клик по предмету в сумках или банке распыляет его (а ещё вскрывает замки, читает свитки и кормит питомца). Предмет под мышкой светится, вопрос про эпики подтверждается сам.
+## Author: Danpiel
+## Version: 1.0.0
+## Category: Professions
+## IconTexture: Interface\Icons\INV_Enchant_Disenchant
+## SavedVariables: dDisenchantDB
+## X-License: MIT
+## AddonCompartmentFunc: dDisenchant_OnAddonCompartmentClick
+
+Locales.lua
+Data.lua
+NoDisenchant.lua
+Actions.lua
+Core.lua
+Options.lua
