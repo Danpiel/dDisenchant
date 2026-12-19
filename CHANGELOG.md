@@ -9,3 +9,5 @@ First version, for **WoW: Forever** (Interface 16001).
 - The game's question about an epic item is answered by itself.
 - An item the game refuses to touch in the bank moves into the bags, and the second click on the same spot disenchants it.
 - Gear of your equipment sets and items protected in EllesmereUI are left alone.
+- Settings in the window Danpiel's addons share (`/daddons`), in EllesmereUI's colours: `/dde` and
+  the addon menu at the minimap open dDisenchant's page there.

@@ -10,6 +10,7 @@
 ## X-License: MIT
 ## AddonCompartmentFunc: dDisenchant_OnAddonCompartmentClick
 
+LibDanpielUI.lua
 Locales.lua
 Data.lua
 NoDisenchant.lua

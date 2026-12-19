@@ -23,7 +23,7 @@ works in the bank and answers the game's question about epics.
 - An item that slides under the resting mouse cannot be clicked for half a second.
 - Out of combat only: the game does not let addons do this in a fight.
 
-Options (Alt, Alt + Ctrl or Alt + Shift; answering for epics): `/dde` or the addon menu at the minimap.
+Shared settings: `/daddons`. Options (Alt, Alt + Ctrl or Alt + Shift; answering for epics): `/dde` or the addon menu at the minimap.
 
 ## Русский
 

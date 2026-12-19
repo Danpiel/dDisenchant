@@ -434,6 +434,5 @@ events:SetScript("OnEvent", function(_, event, arg1, arg2)
 		if ns.db.confirm == nil then
 			ns.db.confirm = true
 		end
-		ns.CreateOptions()
 	end
 end)
