@@ -2,11 +2,13 @@
 ## Title: |cFFFFFFFFd|r|cFFFF5CDDDisenchant|r
 ## Notes: Alt-click an item in your bags or bank to disenchant it, or to open, read or feed it to your pet. The item under the mouse glows, and the question about epics answers itself.
 ## Notes-ruRU: Alt+клик по предмету в сумках или банке распыляет его (а ещё вскрывает замки, читает свитки и кормит питомца). Предмет под мышкой светится, вопрос про эпики подтверждается сам.
+## Notes-deDE: Alt-Klick auf einen Gegenstand in Taschen oder Bank entzaubert ihn (oder öffnet, liest ihn oder verfüttert ihn an dein Tier). Der Gegenstand unter der Maus leuchtet, die Epik-Frage beantwortet sich selbst.
+## Notes-frFR: Alt+clic sur un objet des sacs ou de la banque : désenchanter, ouvrir, lire ou nourrir le familier. L'objet sous la souris brille et la question sur les objets épiques est validée automatiquement.
 ## Author: Danpiel
-## Version: 1.0.0
+## Version: 1.1.0
 ## Category: Professions
 ## IconTexture: Interface\Icons\INV_Enchant_Disenchant
-## SavedVariables: dDisenchantDB
+## SavedVariables: dDisenchantDB, LibDanpielUIDB
 ## X-License: MIT
 ## AddonCompartmentFunc: dDisenchant_OnAddonCompartmentClick
 
